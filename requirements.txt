@@ -1,0 +1,7 @@
+sentence-transformers==3.0.1
+numpy
+pandas
+matplotlib
+scikit-learn
+seaborn
+jupyter
